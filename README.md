@@ -1,1 +1,2 @@
 # Retratos-con-dos-o-tres-luces
+Dos lámparas del tipo Nitraphot de 500 WV. si es posible en combinación con paraguas difusores para hacer que la iluminación resulte más suave, bastan para hacer retratos con luz artificial incluso en casa. De todos modos, no está de más una tercera luz que se sitúe detrás del sujeto para iluminar el fondo, evitando la presencia de sombras, o para dar luminosidad a los cabellos.
